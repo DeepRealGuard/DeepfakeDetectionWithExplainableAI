@@ -20,10 +20,10 @@ if len(sys.argv) > 1:
 else:
     VIDEO_PATH = BASE_PATH / "face++dataset" / "ffpp_real" / "000.mp4"
     
-# Load trained model and scaler
-scaler = joblib.load(MODEL_PATH / "face_svm_scaler.pkl")
+# Load tuned model and scaler
+scaler = joblib.load(MODEL_PATH / "tuned_face_svm_scaler.pkl")
 
-svm_model = joblib.load(MODEL_PATH / "face_svm_model.pkl")
+svm_model = joblib.load(MODEL_PATH / "tuned_face_svm_model.pkl")
 
 
 # Load Haar Cascade
